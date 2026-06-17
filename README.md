@@ -1,2 +1,2 @@
 # IsmaelAmp
-Little Amp project with Juce
+Der Ismael Amp
